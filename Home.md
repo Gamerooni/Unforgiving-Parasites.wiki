@@ -1,0 +1,1 @@
+This is more of a rework than a patch, so I've decided to outline the basic features more formally.
